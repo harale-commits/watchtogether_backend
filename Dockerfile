@@ -6,7 +6,7 @@ COPY . .
 
 RUN go mod download
 
-RUN go build -o server .
+RUN go build -o server ./cmd/server
 
 EXPOSE 2020
 
