@@ -1,15 +1,5 @@
 package handlers
 
-
-
-
 func CheckHealth() {
-	
-	
+
 }
-
-
-
-
-
-
